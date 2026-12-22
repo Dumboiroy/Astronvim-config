@@ -1,9 +1,9 @@
 # AstroNvim config
 
-**NOTE:** This is for AstroNvim v4+
+Requires Neovim 0.12 or newer. AstroNvim is pinned to stable v7 releases.
 
-A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim)
+After pulling a major AstroNvim update, open Neovim, run `:Lazy sync`, and restart Neovim. This refreshes the plugins recorded in `lazy-lock.json`. If startup shows errors before sync finishes, continue to the Lazy window and let the sync complete.
 
-## 🛠️ Configuration
+## Configuration
 
 1. disable mouse in nvim
